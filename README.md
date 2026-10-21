@@ -25,11 +25,6 @@ PHP · SQL · JavaScript · HTML5 · CSS3
 4. Configure a conexão com o banco em: **[arquivo de configuração]**.
 5. Acesse `http://localhost/` + nome da pasta no navegador.
 
-> Preencha os campos em negrito com os nomes reais dos arquivos antes de publicar.
-
-## 📷 Demonstração
-
-Adicione capturas do cardápio, dos pedidos e do painel administrativo na pasta `screenshots/`.
 
 ## 📚 Aprendizados
 
